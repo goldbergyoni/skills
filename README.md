@@ -1,4 +1,6 @@
 # skills
+//My name is vishwajeet Kumar.
+//i wanted to add some feature into your skills repositoy.do you allow me to change this.
 
 A small collection of [Agent Skills](https://docs.claude.com/en/docs/claude-code/skills) for Claude Code, focused on the quality of the AI-steering layer itself — the skills, rules, commands and context files that tell coding agents how to work.
 
